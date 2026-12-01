@@ -298,6 +298,16 @@ DESCRIPTION:Monday 15 February to Friday 19 February 2027.
 END:VEVENT
 
 BEGIN:VEVENT
+UID:reception-screening-20270222@cassiobury-infant-school
+DTSTAMP:20261201T200000Z
+SUMMARY:Reception Screening
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+LOCATION:School
+DESCRIPTION:Reception screening. Monday 22 to Wednesday 24 February 2027.
+END:VEVENT
+
+BEGIN:VEVENT
 UID:csa-readathon-20270302@cassiobury-infant-school
 DTSTAMP:20261014T073314Z
 SUMMARY:[Provisional] CSA Readathon
